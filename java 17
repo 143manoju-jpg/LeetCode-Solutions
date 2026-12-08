@@ -1,0 +1,10 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        String str = "abcd";          // 1. Initializes str with "abcd"
+        System.out.print(str);        // 2. Prints "abcd" to the console
+        // str = "efgh";              // 3. Ignored (single-line comment)
+        // System.out.print(str);     // 4. Ignored (single-line comment)
+    }
+}
